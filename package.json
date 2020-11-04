@@ -42,5 +42,8 @@
     "ts-node": "~8.3.0",
     "tslint": "~6.1.0",
     "typescript": "~3.8.3"
+  },
+  "optionalDependencies": {
+    "heroes": "github:juanbulls/heroes#370aad6b8be38488ab6cd13720dcd9ba5054e9d9"
   }
 }
